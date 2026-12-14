@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /p/
+Sitemap: https://11ky-code.github.io/govbid-site/sitemap.xml
