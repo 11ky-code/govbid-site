@@ -5,16 +5,24 @@
 <link>https://11ky-code.github.io/govbid-site/index.html</link>
 <description>每日汇总政府采购公开公告：废标清单、采购意向预算榜、强相关命中。每日一条，机器生成，数字可回溯到源站。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0800</lastBuildDate>
 <generator>earners/dist/bin/make_feed.py</generator>
 <atom:link href="https://11ky-code.github.io/govbid-site/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>12-14｜废标 40 条，最大意向单 1.73 亿</title>
+<title>12-15｜废标 40 条，最大意向单 1.73 亿</title>
+<link>https://11ky-code.github.io/govbid-site/index.html</link>
+<guid isPermaLink="true">https://11ky-code.github.io/govbid-site/index.html</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+<category>招标公告</category>
+<description>&lt;p&gt;&lt;b&gt;12-15｜废标 40 条，最大意向单 1.73 亿&lt;/b&gt;&lt;/p&gt;&lt;p&gt;新增公告 1951 条 / 废标终止 40 条 / 强相关 176 条&lt;/p&gt;&lt;p&gt;完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;small&gt;数据来自服务器当日扫描结果，数字可点回源站核对。&lt;/small&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>12-14｜废标 52 条，新增公告 1951 条，最大意向单 1.73 亿</title>
 <link>https://11ky-code.github.io/govbid-site/index.html</link>
 <guid isPermaLink="true">https://11ky-code.github.io/govbid-site/index.html</guid>
 <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
 <category>招标公告</category>
-<description>&lt;p&gt;&lt;b&gt;12-14｜废标 40 条，最大意向单 1.73 亿&lt;/b&gt;&lt;/p&gt;&lt;p&gt;新增公告 1936 条 / 废标终止 40 条 / 强相关 175 条&lt;/p&gt;&lt;p&gt;完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;small&gt;数据来自服务器当日扫描结果，数字可点回源站核对。&lt;/small&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;12-14｜废标 52 条，新增公告 1951 条，最大意向单 1.73 亿&lt;/b&gt;&lt;/p&gt;&lt;p&gt;新增公告 1951 条 / 废标终止 52 条 / 强相关 176 条&lt;/p&gt;&lt;p&gt;完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;small&gt;数据来自服务器当日扫描结果，数字可点回源站核对。&lt;/small&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>12-13｜废标 0 条，新增公告 45 条</title>
@@ -111,14 +119,6 @@
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
 <category>招标公告</category>
 <description>&lt;p&gt;&lt;b&gt;11-30｜废标 0 条，新增公告 5 条，最大意向单 5220 万&lt;/b&gt;&lt;/p&gt;&lt;p&gt;新增公告 5 条 / 废标终止 0 条 / 强相关 0 条&lt;/p&gt;&lt;p&gt;完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;small&gt;数据来自服务器当日扫描结果，数字可点回源站核对。&lt;/small&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>11-29｜废标 0 条，新增公告 1 条，最大意向单 0.3 万</title>
-<link>https://11ky-code.github.io/govbid-site/index.html</link>
-<guid isPermaLink="true">https://11ky-code.github.io/govbid-site/index.html</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-<category>招标公告</category>
-<description>&lt;p&gt;&lt;b&gt;11-29｜废标 0 条，新增公告 1 条，最大意向单 0.3 万&lt;/b&gt;&lt;/p&gt;&lt;p&gt;新增公告 1 条 / 废标终止 0 条 / 强相关 0 条&lt;/p&gt;&lt;p&gt;完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;small&gt;数据来自服务器当日扫描结果，数字可点回源站核对。&lt;/small&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
