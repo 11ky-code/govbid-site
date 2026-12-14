@@ -1,0 +1,164 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "招标盯梢日报",
+ "home_page_url": "https://11ky-code.github.io/govbid-site/index.html",
+ "feed_url": "https://11ky-code.github.io/govbid-site/feed.json",
+ "description": "每日汇总政府采购公开公告：废标清单、采购意向预算榜、强相关命中。",
+ "language": "zh-CN",
+ "items": [
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-14｜废标 40 条，最大意向单 1.73 亿",
+   "content_html": "<p><b>12-14｜废标 40 条，最大意向单 1.73 亿</b></p><p>新增公告 1350 条 / 废标终止 40 条 / 强相关 146 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-14T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-13｜废标 0 条，新增公告 40 条",
+   "content_html": "<p><b>12-13｜废标 0 条，新增公告 40 条</b></p><p>新增公告 40 条 / 废标终止 0 条 / 强相关 2 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-13T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-12｜废标 0 条，新增公告 3 条",
+   "content_html": "<p><b>12-12｜废标 0 条，新增公告 3 条</b></p><p>新增公告 3 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-12T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-11｜废标 4 条，新增公告 196 条，最大意向单 4409 万",
+   "content_html": "<p><b>12-11｜废标 4 条，新增公告 196 条，最大意向单 4409 万</b></p><p>新增公告 196 条 / 废标终止 4 条 / 强相关 20 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-11T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-10｜废标 5 条，新增公告 99 条，最大意向单 4884 万",
+   "content_html": "<p><b>12-10｜废标 5 条，新增公告 99 条，最大意向单 4884 万</b></p><p>新增公告 99 条 / 废标终止 5 条 / 强相关 9 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-10T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-09｜废标 1 条，新增公告 24 条，最大意向单 1.25 亿",
+   "content_html": "<p><b>12-09｜废标 1 条，新增公告 24 条，最大意向单 1.25 亿</b></p><p>新增公告 24 条 / 废标终止 1 条 / 强相关 3 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-09T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-08｜废标 0 条，新增公告 36 条，最大意向单 8034 万",
+   "content_html": "<p><b>12-08｜废标 0 条，新增公告 36 条，最大意向单 8034 万</b></p><p>新增公告 36 条 / 废标终止 0 条 / 强相关 5 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-08T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-07｜废标 0 条，新增公告 5 条，最大意向单 7347 万",
+   "content_html": "<p><b>12-07｜废标 0 条，新增公告 5 条，最大意向单 7347 万</b></p><p>新增公告 5 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-07T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-04｜废标 0 条，新增公告 9 条，最大意向单 9900 万",
+   "content_html": "<p><b>12-04｜废标 0 条，新增公告 9 条，最大意向单 9900 万</b></p><p>新增公告 9 条 / 废标终止 0 条 / 强相关 1 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-04T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-03｜废标 0 条，新增公告 4 条，最大意向单 8000 万",
+   "content_html": "<p><b>12-03｜废标 0 条，新增公告 4 条，最大意向单 8000 万</b></p><p>新增公告 4 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-03T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-02｜废标 0 条，新增公告 2 条，最大意向单 1.37 亿",
+   "content_html": "<p><b>12-02｜废标 0 条，新增公告 2 条，最大意向单 1.37 亿</b></p><p>新增公告 2 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-02T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "12-01｜废标 0 条，新增公告 2 条，最大意向单 34.50 亿",
+   "content_html": "<p><b>12-01｜废标 0 条，新增公告 2 条，最大意向单 34.50 亿</b></p><p>新增公告 2 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-12-01T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "11-30｜废标 0 条，新增公告 2 条，最大意向单 5220 万",
+   "content_html": "<p><b>11-30｜废标 0 条，新增公告 2 条，最大意向单 5220 万</b></p><p>新增公告 2 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-11-30T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  },
+  {
+   "id": "https://11ky-code.github.io/govbid-site/index.html",
+   "url": "https://11ky-code.github.io/govbid-site/index.html",
+   "title": "11-27｜废标 0 条，新增公告 2 条，最大意向单 2000 万",
+   "content_html": "<p><b>11-27｜废标 0 条，新增公告 2 条，最大意向单 2000 万</b></p><p>新增公告 2 条 / 废标终止 0 条 / 强相关 0 条</p><p>完整清单（逐条标题 + 原文链接 + 按省筛选）只对订阅用户开放。</p><p><small>数据来自服务器当日扫描结果，数字可点回源站核对。</small></p>",
+   "date_published": "2026-11-27T08:00:00+08:00",
+   "tags": [
+    "招标公告",
+    "政府采购"
+   ]
+  }
+ ]
+}
