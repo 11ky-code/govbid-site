@@ -1,56 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://11ky-code.github.io/govbid-site/index.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/sample.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/portfolio.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/all.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-hubei.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-tianjin.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-guangxi.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-shandong.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-shanxi.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-anhui.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-hunan.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-jilin.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-jiangsu.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-guizhou.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-zhejiang.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-central.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/province-sinopec.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-wuhan.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-yichang.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-jingzhou.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-xiangyang.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-enshi.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-shiyan.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-ezhou.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-xiaogan.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-huanggang.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-jingmen.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-huangshi.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-qianjiang.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-xianning.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-xiantao.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-tianmen.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-suizhou.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/city-shennongjia.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-medical.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-education.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-food.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-transport.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-water.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-agriculture.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-construction.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-it.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-security.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-property.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-office.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/cat-consulting.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-06.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-07.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-08.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-09.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-10.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-11.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://11ky-code.github.io/govbid-site/rank-2026-12.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/index.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/all.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-agriculture.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-construction.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-consulting.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-education.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-food.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-it.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-medical.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-office.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-property.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-security.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-transport.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/cat-water.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-enshi.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-ezhou.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-huanggang.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-huangshi.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-jingmen.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-jingzhou.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-qianjiang.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-shennongjia.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-shiyan.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-suizhou.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-tianmen.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-wuhan.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-xiangyang.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-xianning.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-xiantao.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-xiaogan.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/city-yichang.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/feed.json</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/feed.xml</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/find.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/portfolio.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-anhui.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-central.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-guangxi.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-guizhou.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-hubei.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-hunan.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-jiangsu.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-jilin.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-shandong.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-shanxi.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-sinopec.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-tianjin.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/province-zhejiang.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/q-data.json</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/q.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-06.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-07.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-08.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-09.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-10.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-11.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/rank-2026-12.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sample.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/shop.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sitemap.xml</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-B01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C04.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C05.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C06.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C07.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C08.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C09.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C10.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C11.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C12.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C13.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C14.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C15.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C16.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C17.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-C18.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K04.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K05.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K06.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K07.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K08.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K09.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-K10.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-L01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-L02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-L03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M04.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M05.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-M06.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-N01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-N02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-N03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P02.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P03.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P04.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P05.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P06.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-P07.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-X01.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://11ky-code.github.io/govbid-site/sku-index.json</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 </urlset>
