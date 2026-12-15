@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>标书格式自查清单 · 57 项 · 免费可打印</title>
+<meta name="description" content="投标文件格式自查清单：资格 / 商务 / 技术 / 封装 / 递交 57 项逐项勾选，进度与未勾选清单自动汇总，勾选状态存本机浏览器，可打印。免费。">
+<style>
+:root{--bg:#f6f5f1;--ink:#1c1c1a;--muted:#6b6a64;--line:#d8d5cc;--card:#fff;--accent:#14532d;--accent2:#1b6b3a;--soft:#e7f0e9;--warn:#8a2c1a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:880px;margin:0 auto;padding:16px 14px 70px}
+.kicker{font-size:13px;color:var(--muted)}
+header{padding:6px 0 2px}
+header h1{font-size:24px;line-height:1.25;margin:4px 0 6px;letter-spacing:.4px}
+header p{margin:0;font-size:14px;color:#4b4a44}
+.hud{position:sticky;top:0;z-index:9;background:rgba(246,245,241,.97);border-bottom:1px solid var(--line);margin:12px -14px 4px;padding:10px 14px 12px}
+.hudtop{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.hudtop b{font-size:17px;font-variant-numeric:tabular-nums}
+.hudtop .rest{font-size:15px;font-weight:700;color:var(--warn)}
+.hudtop .rest.ok{color:var(--accent)}
+.bar{height:12px;border-radius:999px;background:#e2dfd5;overflow:hidden;margin:8px 0 2px}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1b6b3a,#35a463);transition:width .25s ease}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:12.5px;line-height:1.5;padding:3px 9px;border-radius:999px;background:#ece9df;color:#444;white-space:nowrap}
+.chip.done{background:var(--soft);color:var(--accent);font-weight:600}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:active{transform:translateY(1px)}
+h2.grp{display:flex;align-items:center;gap:8px;font-size:18px;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+h2.grp .gc{margin-left:auto;font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+ul.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.it{background:var(--card);border:1px solid var(--line);border-left:4px solid transparent;border-radius:12px;padding:2px 10px 2px 8px}
+.it.on{border-left-color:#2e9e5b;background:#f4f9f5}
+.row{display:flex;align-items:flex-start;gap:10px;padding:11px 0 9px;cursor:pointer;min-height:46px}
+.cb{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid #9a978c;border-radius:7px;background:#fff;cursor:pointer;position:relative}
+.cb:hover{border-color:var(--accent)}
+.cb:focus-visible{outline:3px solid #8ab89a;outline-offset:2px}
+.cb:checked{background:var(--accent2);border-color:var(--accent2)}
+.cb:checked::after{content:"";position:absolute;left:7px;top:3px;width:5px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(43deg)}
+.no{flex:none;min-width:22px;font-size:12px;color:var(--muted);padding-top:4px;font-variant-numeric:tabular-nums}
+.tx{flex:1;min-width:0}
+.ttl{display:block;font-size:15.5px;font-weight:600;line-height:1.4;word-break:break-word}
+.why{display:block;font-size:13px;line-height:1.45;color:var(--warn);margin-top:3px}
+.why i{font-style:normal;color:var(--muted);margin-right:4px}
+.tag{flex:none;font-size:11.5px;line-height:1.6;padding:1px 6px;border-radius:6px;border:1px solid var(--line);color:#555;margin-top:2px;white-space:nowrap}
+.tag.must{background:#fdece8;border-color:#f0c7bd;color:#8a2c1a}
+.tag.imp{background:#fff5df;border-color:#ecd9a9;color:#7a5a10}
+details.kp{margin:0 0 8px 42px;font-size:13px;color:#555}
+details.kp summary{cursor:pointer;color:#3c6149;font-size:13px;padding:2px 0;list-style:none;min-height:28px}
+details.kp summary::-webkit-details-marker{display:none}
+details.kp summary::before{content:"▸ ";}
+details.kp[open] summary::before{content:"▾ ";}
+details.kp p{margin:2px 0 8px;line-height:1.6}
+#todo{margin-top:30px;background:#fff;border:1px dashed #b5b0a1;border-radius:12px;padding:14px 16px}
+#todo h2{font-size:17px;margin:0 0 4px}
+#todo .hint{font-size:13px;color:var(--muted);margin:0 0 8px}
+#todo ol{margin:0;padding-left:22px;font-size:14px}
+#todo li{margin:5px 0;line-height:1.45}
+#todo .empty{color:var(--accent);font-weight:600;font-size:15px}
+.cta{margin-top:30px;background:#12321f;color:#eaf2ec;border-radius:14px;padding:18px 16px}
+.cta h2{font-size:18px;margin:0 0 6px;color:#fff}
+.cta p{margin:0 0 10px;font-size:14px;line-height:1.6}
+.offer{display:flex;flex-direction:column;gap:10px}
+.offer a{display:block;text-decoration:none;color:#12321f;background:#fff;border-radius:12px;padding:12px 14px;min-height:56px}
+.offer a b{display:block;font-size:16px}
+.offer a span{display:block;font-size:13px;color:#41564a;margin-top:2px;line-height:1.5}
+.cta .fine{font-size:12.5px;color:#b8c9bd;margin:12px 0 0}
+footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
+@media (max-width:480px){
+  .wrap{padding:12px 10px 60px}
+  .hud{margin-left:-10px;margin-right:-10px;padding:8px 10px 10px}
+  header h1{font-size:21px}
+  .ttl{font-size:15px}
+  .tag{display:none}
+  details.kp{margin-left:36px}
+}
+@media print{
+  @page{margin:12mm}
+  body{background:#fff;font-size:10.5pt}
+  .wrap{max-width:none;padding:0}
+  .hud{position:static;background:#fff;border-bottom:1px solid #000;margin:0 0 8px;padding:4px 0}
+  .actions,.noprint{display:none!important}
+  .bar{height:8px;background:#eee;border:1px solid #999}
+  .bar>i{background:#333;transition:none}
+  .chip{background:#fff;border:1px solid #999}
+  .it{break-inside:avoid;border:1px solid #aaa;border-left:3px solid #333;background:#fff}
+  .it.on{border-left:3px solid #333;background:#fff}
+  .row{min-height:0;padding:6px 0 4px}
+  .cb{appearance:auto;-webkit-appearance:auto;width:14px;height:14px;margin:2px 0 0;border:1px solid #000;border-radius:2px;background:#fff;position:static}
+  .cb::after{display:none!important}
+  details.kp{display:none}
+  .why{color:#000}
+  .tag{display:inline-block;border-color:#999}
+  h2.grp{break-after:avoid;margin:14px 0 6px}
+  #todo{break-inside:auto;border:1px solid #000;margin-top:16px}
+  .cta{background:#fff;color:#000;border:1px solid #000;break-inside:avoid}
+  .cta h2{color:#000}
+  .offer a{border:1px solid #000;color:#000;min-height:0;padding:6px 8px}
+  .offer a span{color:#000}
+  .cta .fine{color:#000}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>标书格式自查清单</h1>
+<p class="kicker">57 项 · 资格 / 商务 / 技术 / 封装 / 递交 · 免费 · 可打印 · 勾选状态只存在本机浏览器</p>
+</header>
+
+<div class="hud">
+  <div class="hudtop">
+    <b id="done-n">已勾 0 / 57</b>
+    <span class="rest" id="rest">还差 57 项</span>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+  <div class="chips"><span class="chip" id="ch-资格">资格 0/15</span>
+<span class="chip" id="ch-商务">商务 0/12</span>
+<span class="chip" id="ch-技术">技术 0/12</span>
+<span class="chip" id="ch-封装">封装 0/9</span>
+<span class="chip" id="ch-递交">递交 0/9</span></div>
+  <div class="actions noprint">
+    <button type="button" class="primary" id="btn-print">打印 / 存 PDF</button>
+    <button type="button" id="btn-clear">全部清空</button>
+  </div>
+</div>
+
+<p class="kicker">逐项点一下就是「已核」。没核完的会自动出现在页面最下方的未勾选清单里，打印后照着补。每项下面的红字是这一项最常见的废标点；点「判定要点」看招标文件里该核对哪里。</p>
+
+<h2 class="grp" id="g-资格">资格<span class="gc" id="c-资格">0/15</span></h2>
+<ul class="items">
+<li class="it" data-no="1">
+<label class="row"><input class="cb" type="checkbox" data-i="1" data-g="资格" aria-label="第 1 项 营业执照 / 事业单位法人证书"><span class="no">01</span><span class="tx"><span class="ttl">营业执照 / 事业单位法人证书</span><span class="why"><i>易废</i>证照过期或范围不含标的</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>复印件加盖公章；主体名称、统一社会信用代码、经营范围与标的匹配，证照在有效期</p></details>
+</li>
+<li class="it" data-no="2">
+<label class="row"><input class="cb" type="checkbox" data-i="2" data-g="资格" aria-label="第 2 项 法定代表人身份证明"><span class="no">02</span><span class="tx"><span class="ttl">法定代表人身份证明</span><span class="why"><i>易废</i>未签字或与授权书矛盾</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>姓名、职务、身份证号与营业执照一致；按招标文件格式逐项填写</p></details>
+</li>
+<li class="it" data-no="3">
+<label class="row"><input class="cb" type="checkbox" data-i="3" data-g="资格" aria-label="第 3 项 授权委托书与授权代表身份证"><span class="no">03</span><span class="tx"><span class="ttl">授权委托书与授权代表身份证</span><span class="why"><i>易废</i>授权过期或缺法人签字</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>授权事项、权限、期限明确；法定代表人签字/盖章；附受托人身份证复印件</p></details>
+</li>
+<li class="it" data-no="4">
+<label class="row"><input class="cb" type="checkbox" data-i="4" data-g="资格" aria-label="第 4 项 信用记录查询（信用中国 / 中国政府采购网）"><span class="no">04</span><span class="tx"><span class="ttl">信用记录查询（信用中国 / 中国政府采购网）</span><span class="why"><i>易废</i>截图过期或存在失信记录</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>按招标文件要求的查询日期与网站截图；无失信被执行人、重大税收违法、政府采购严重违法失信记录</p></details>
+</li>
+<li class="it" data-no="5">
+<label class="row"><input class="cb" type="checkbox" data-i="5" data-g="资格" aria-label="第 5 项 参加采购活动前三年内重大违法记录书面声明"><span class="no">05</span><span class="tx"><span class="ttl">参加采购活动前三年内重大违法记录书面声明</span><span class="why"><i>易废</i>未盖章或与事实不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>按格式提供；成立不足三年的按实际年限</p></details>
+</li>
+<li class="it" data-no="6">
+<label class="row"><input class="cb" type="checkbox" data-i="6" data-g="资格" aria-label="第 6 项 依法缴纳税收证明"><span class="no">06</span><span class="tx"><span class="ttl">依法缴纳税收证明</span><span class="why"><i>易废</i>月份不足或未盖公章</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>招标文件要求的月份/期间；完税证明或零申报记录</p></details>
+</li>
+<li class="it" data-no="7">
+<label class="row"><input class="cb" type="checkbox" data-i="7" data-g="资格" aria-label="第 7 项 社会保险缴纳证明"><span class="no">07</span><span class="tx"><span class="ttl">社会保险缴纳证明</span><span class="why"><i>易废</i>月份不足或人数不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>投标截止前指定月份；附参保人员名单或汇总表</p></details>
+</li>
+<li class="it" data-no="8">
+<label class="row"><input class="cb" type="checkbox" data-i="8" data-g="资格" aria-label="第 8 项 财务状况报告 / 银行资信证明"><span class="no">08</span><span class="tx"><span class="ttl">财务状况报告 / 银行资信证明</span><span class="why"><i>易废</i>缺页未盖章或证明过期</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>经审计的财务报告或银行资信证明；按年度要求提供</p></details>
+</li>
+<li class="it" data-no="9">
+<label class="row"><input class="cb" type="checkbox" data-i="9" data-g="资格" aria-label="第 9 项 特定行业资格 / 许可证"><span class="no">09</span><span class="tx"><span class="ttl">特定行业资格 / 许可证</span><span class="why"><i>易废</i>等级不足或证书过期</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>行业资质等级、许可范围、有效期；与采购标的对应</p></details>
+</li>
+<li class="it" data-no="10">
+<label class="row"><input class="cb" type="checkbox" data-i="10" data-g="资格" aria-label="第 10 项 制造商授权 / 代理链"><span class="no">10</span><span class="tx"><span class="ttl">制造商授权 / 代理链</span><span class="why"><i>易废</i>授权链断裂或项目不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>授权书原件或加盖制造商公章；授权期限覆盖投标及质保期；完整代理链</p></details>
+</li>
+<li class="it" data-no="11">
+<label class="row"><input class="cb" type="checkbox" data-i="11" data-g="资格" aria-label="第 11 项 类似业绩合同与验收证明"><span class="no">11</span><span class="tx"><span class="ttl">类似业绩合同与验收证明</span><span class="why"><i>易废</i>金额时间不够或缺验收</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>合同关键页（主体、标的、金额、签字页）+ 验收/证明；满足数量、金额、时间要求</p></details>
+</li>
+<li class="it" data-no="12">
+<label class="row"><input class="cb" type="checkbox" data-i="12" data-g="资格" aria-label="第 12 项 项目负责人及主要人员证书、社保"><span class="no">12</span><span class="tx"><span class="ttl">项目负责人及主要人员证书、社保</span><span class="why"><i>易废</i>证书过期或社保不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>证书在有效期；社保在本单位；人员数量与岗位满足要求</p></details>
+</li>
+<li class="it" data-no="13">
+<label class="row"><input class="cb" type="checkbox" data-i="13" data-g="资格" aria-label="第 13 项 联合体协议（如适用）"><span class="no">13</span><span class="tx"><span class="ttl">联合体协议（如适用）</span><span class="why"><i>易废</i>缺章或成员缺资质</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>各方权利义务、牵头人、连带责任、各方盖章</p></details>
+</li>
+<li class="it" data-no="14">
+<label class="row"><input class="cb" type="checkbox" data-i="14" data-g="资格" aria-label="第 14 项 中小企业 / 监狱企业 / 残疾人福利性单位声明函"><span class="no">14</span><span class="tx"><span class="ttl">中小企业 / 监狱企业 / 残疾人福利性单位声明函</span><span class="why"><i>易废</i>行业填错或未盖章</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>按采购标的所属行业填报；内容真实；格式与招标文件一致</p></details>
+</li>
+<li class="it" data-no="15">
+<label class="row"><input class="cb" type="checkbox" data-i="15" data-g="资格" aria-label="第 15 项 关联关系与利益冲突声明"><span class="no">15</span><span class="tx"><span class="ttl">关联关系与利益冲突声明</span><span class="why"><i>易废</i>漏填或与股东结构矛盾</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>声明与采购人、代理机构、其他投标人不存在影响公正性的关系</p></details>
+</li>
+</ul>
+<h2 class="grp" id="g-商务">商务<span class="gc" id="c-商务">0/12</span></h2>
+<ul class="items">
+<li class="it" data-no="16">
+<label class="row"><input class="cb" type="checkbox" data-i="16" data-g="商务" aria-label="第 16 项 投标函"><span class="no">16</span><span class="tx"><span class="ttl">投标函</span><span class="why"><i>易废</i>大小写不一致或未盖章</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>报价、投标有效期、履约承诺、签字盖章完整；唱标信息与开标一览表一致</p></details>
+</li>
+<li class="it" data-no="17">
+<label class="row"><input class="cb" type="checkbox" data-i="17" data-g="商务" aria-label="第 17 项 开标一览表"><span class="no">17</span><span class="tx"><span class="ttl">开标一览表</span><span class="why"><i>易废</i>包号错或报价为空</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>项目名称、编号、包号、报价、工期/交货期、保证金等按格式填写</p></details>
+</li>
+<li class="it" data-no="18">
+<label class="row"><input class="cb" type="checkbox" data-i="18" data-g="商务" aria-label="第 18 项 分项报价表"><span class="no">18</span><span class="tx"><span class="ttl">分项报价表</span><span class="why"><i>易废</i>合计与总价不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>分项数量、单价、合计与总价一致；含税/不含税口径清楚</p></details>
+</li>
+<li class="it" data-no="19">
+<label class="row"><input class="cb" type="checkbox" data-i="19" data-g="商务" aria-label="第 19 项 投标有效期"><span class="no">19</span><span class="tx"><span class="ttl">投标有效期</span><span class="why"><i>易废</i>短于要求或起算日错</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>自投标截止日起算，满足招标文件最低天数</p></details>
+</li>
+<li class="it" data-no="20">
+<label class="row"><input class="cb" type="checkbox" data-i="20" data-g="商务" aria-label="第 20 项 交货期 / 服务期 / 工期响应"><span class="no">20</span><span class="tx"><span class="ttl">交货期 / 服务期 / 工期响应</span><span class="why"><i>易废</i>表述模糊或超上限</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>写具体天数或日期，满足招标文件上限</p></details>
+</li>
+<li class="it" data-no="21">
+<label class="row"><input class="cb" type="checkbox" data-i="21" data-g="商务" aria-label="第 21 项 质保期与售后承诺"><span class="no">21</span><span class="tx"><span class="ttl">质保期与售后承诺</span><span class="why"><i>易废</i>质保低于要求或响应慢</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>质保年限、响应时间、到场时间、备机/备件、服务网点</p></details>
+</li>
+<li class="it" data-no="22">
+<label class="row"><input class="cb" type="checkbox" data-i="22" data-g="商务" aria-label="第 22 项 付款方式响应"><span class="no">22</span><span class="tx"><span class="ttl">付款方式响应</span><span class="why"><i>易废</i>未响应或出现禁止偏离</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>接受或按要求提出商务偏离；明确各期付款比例</p></details>
+</li>
+<li class="it" data-no="23">
+<label class="row"><input class="cb" type="checkbox" data-i="23" data-g="商务" aria-label="第 23 项 合同条款偏离表"><span class="no">23</span><span class="tx"><span class="ttl">合同条款偏离表</span><span class="why"><i>易废</i>漏项或负偏离未说明</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>逐条填写响应/偏离；无偏离也要提交空表或“完全响应”</p></details>
+</li>
+<li class="it" data-no="24">
+<label class="row"><input class="cb" type="checkbox" data-i="24" data-g="商务" aria-label="第 24 项 商务偏离表"><span class="no">24</span><span class="tx"><span class="ttl">商务偏离表</span><span class="why"><i>易废</i>与合同偏离表口径不一</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>与合同条款偏离表口径一致；偏差不超过允许范围</p></details>
+</li>
+<li class="it" data-no="25">
+<label class="row"><input class="cb" type="checkbox" data-i="25" data-g="商务" aria-label="第 25 项 投标保证金 / 保函"><span class="no">25</span><span class="tx"><span class="ttl">投标保证金 / 保函</span><span class="why"><i>易废</i>到账晚或保函格式不符</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>金额、形式、到账时间、保函格式、受益人符合要求</p></details>
+</li>
+<li class="it" data-no="26">
+<label class="row"><input class="cb" type="checkbox" data-i="26" data-g="商务" aria-label="第 26 项 履约保证金承诺"><span class="no">26</span><span class="tx"><span class="ttl">履约保证金承诺</span><span class="why"><i>易废</i>比例不足或未承诺</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>比例、提交时限、形式满足要求</p></details>
+</li>
+<li class="it" data-no="27">
+<label class="row"><input class="cb" type="checkbox" data-i="27" data-g="商务" aria-label="第 27 项 价格扣除 / 优惠材料（如需）"><span class="no">27</span><span class="tx"><span class="ttl">价格扣除 / 优惠材料（如需）</span><span class="why"><i>易废</i>漏附声明函或口径不一</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>声明函、证明材料齐全并按规定顺序装订</p></details>
+</li>
+</ul>
+<h2 class="grp" id="g-技术">技术<span class="gc" id="c-技术">0/12</span></h2>
+<ul class="items">
+<li class="it" data-no="28">
+<label class="row"><input class="cb" type="checkbox" data-i="28" data-g="技术" aria-label="第 28 项 技术参数逐条响应表"><span class="no">28</span><span class="tx"><span class="ttl">技术参数逐条响应表</span><span class="why"><i>易废</i>只写完全响应或漏项</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>逐条抄录招标参数并填写响应值；证明文件页码对应</p></details>
+</li>
+<li class="it" data-no="29">
+<label class="row"><input class="cb" type="checkbox" data-i="29" data-g="技术" aria-label="第 29 项 技术偏离表"><span class="no">29</span><span class="tx"><span class="ttl">技术偏离表</span><span class="why"><i>易废</i>出现负偏离或漏项</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>无负偏离；正偏离需有依据；与参数响应表一致</p></details>
+</li>
+<li class="it" data-no="30">
+<label class="row"><input class="cb" type="checkbox" data-i="30" data-g="技术" aria-label="第 30 项 检测报告 / 检验报告"><span class="no">30</span><span class="tx"><span class="ttl">检测报告 / 检验报告</span><span class="why"><i>易废</i>型号不一致或报告过期</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>报告在有效期、型号一致、CNAS/CMA 等资质符合要求</p></details>
+</li>
+<li class="it" data-no="31">
+<label class="row"><input class="cb" type="checkbox" data-i="31" data-g="技术" aria-label="第 31 项 产品彩页 / 说明书 / 样品"><span class="no">31</span><span class="tx"><span class="ttl">产品彩页 / 说明书 / 样品</span><span class="why"><i>易废</i>与响应表不一致或迟到</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>彩页型号、参数与响应表一致；样品按要求密封/标识</p></details>
+</li>
+<li class="it" data-no="32">
+<label class="row"><input class="cb" type="checkbox" data-i="32" data-g="技术" aria-label="第 32 项 技术方案完整性"><span class="no">32</span><span class="tx"><span class="ttl">技术方案完整性</span><span class="why"><i>易废</i>漏模块或套用模板</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>需求分析、总体设计、功能/性能、接口、部署、安全、运维</p></details>
+</li>
+<li class="it" data-no="33">
+<label class="row"><input class="cb" type="checkbox" data-i="33" data-g="技术" aria-label="第 33 项 实施方案、组织架构与进度计划"><span class="no">33</span><span class="tx"><span class="ttl">实施方案、组织架构与进度计划</span><span class="why"><i>易废</i>进度与交货期矛盾</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>里程碑、人员分工、工期网络图、交付物清单</p></details>
+</li>
+<li class="it" data-no="34">
+<label class="row"><input class="cb" type="checkbox" data-i="34" data-g="技术" aria-label="第 34 项 项目团队配置与证书"><span class="no">34</span><span class="tx"><span class="ttl">项目团队配置与证书</span><span class="why"><i>易废</i>证书过期或社保不符</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>岗位、人数、证书、社保、驻场承诺；与资格文件一致</p></details>
+</li>
+<li class="it" data-no="35">
+<label class="row"><input class="cb" type="checkbox" data-i="35" data-g="技术" aria-label="第 35 项 设备 / 软件配置清单"><span class="no">35</span><span class="tx"><span class="ttl">设备 / 软件配置清单</span><span class="why"><i>易废</i>与报价表不符或许可不足</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>品牌、型号、数量、配置、许可期限与报价表一致</p></details>
+</li>
+<li class="it" data-no="36">
+<label class="row"><input class="cb" type="checkbox" data-i="36" data-g="技术" aria-label="第 36 项 培训、验收与移交方案"><span class="no">36</span><span class="tx"><span class="ttl">培训、验收与移交方案</span><span class="why"><i>易废</i>无验收标准或缺移交清单</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>培训对象/课时、验收标准、移交清单、文档</p></details>
+</li>
+<li class="it" data-no="37">
+<label class="row"><input class="cb" type="checkbox" data-i="37" data-g="技术" aria-label="第 37 项 安全、保密、等保要求响应"><span class="no">37</span><span class="tx"><span class="ttl">安全、保密、等保要求响应</span><span class="why"><i>易废</i>漏等保要求或未签保密</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>等级保护、信息保密、人员保密协议、应急处置</p></details>
+</li>
+<li class="it" data-no="38">
+<label class="row"><input class="cb" type="checkbox" data-i="38" data-g="技术" aria-label="第 38 项 节能环保产品 / 认证清单"><span class="no">38</span><span class="tx"><span class="ttl">节能环保产品 / 认证清单</span><span class="why"><i>易废</i>应提供未提供或证书过期</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>强制采购/优先采购品目认证、环境标志证书</p></details>
+</li>
+<li class="it" data-no="39">
+<label class="row"><input class="cb" type="checkbox" data-i="39" data-g="技术" aria-label="第 39 项 软件著作权 / 正版软件承诺"><span class="no">39</span><span class="tx"><span class="ttl">软件著作权 / 正版软件承诺</span><span class="why"><i>易废</i>名称不一致或缺授权</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>软著证书、正版授权、无侵权承诺</p></details>
+</li>
+</ul>
+<h2 class="grp" id="g-封装">封装<span class="gc" id="c-封装">0/9</span></h2>
+<ul class="items">
+<li class="it" data-no="40">
+<label class="row"><input class="cb" type="checkbox" data-i="40" data-g="封装" aria-label="第 40 项 正本 / 副本数量与标识"><span class="no">40</span><span class="tx"><span class="ttl">正本 / 副本数量与标识</span><span class="why"><i>易废</i>份数不足或正副本混装</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>按招标文件份数；封面清楚标注“正本”“副本”</p></details>
+</li>
+<li class="it" data-no="41">
+<label class="row"><input class="cb" type="checkbox" data-i="41" data-g="封装" aria-label="第 41 项 封面标注"><span class="no">41</span><span class="tx"><span class="ttl">封面标注</span><span class="why"><i>易废</i>项目编号错或包号缺失</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>项目名称、项目编号、包号、投标人名称、日期齐全</p></details>
+</li>
+<li class="it" data-no="42">
+<label class="row"><input class="cb" type="checkbox" data-i="42" data-g="封装" aria-label="第 42 项 签字、盖章、骑缝章"><span class="no">42</span><span class="tx"><span class="ttl">签字、盖章、骑缝章</span><span class="why"><i>易废</i>漏签漏盖或骑缝章断页</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>要求的页面逐页签字/盖章；复印件加盖公章；骑缝章完整</p></details>
+</li>
+<li class="it" data-no="43">
+<label class="row"><input class="cb" type="checkbox" data-i="43" data-g="封装" aria-label="第 43 项 目录与页码"><span class="no">43</span><span class="tx"><span class="ttl">目录与页码</span><span class="why"><i>易废</i>目录漏项或页码错乱</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>目录与正文页码一致；按招标文件规定顺序装订</p></details>
+</li>
+<li class="it" data-no="44">
+<label class="row"><input class="cb" type="checkbox" data-i="44" data-g="封装" aria-label="第 44 项 电子版（U盘/光盘）格式与份数"><span class="no">44</span><span class="tx"><span class="ttl">电子版（U盘/光盘）格式与份数</span><span class="why"><i>易废</i>格式错或文件损坏</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>PDF/可编辑版、命名规范、份数、是否加密按招标文件</p></details>
+</li>
+<li class="it" data-no="45">
+<label class="row"><input class="cb" type="checkbox" data-i="45" data-g="封装" aria-label="第 45 项 电子版与纸质版一致性"><span class="no">45</span><span class="tx"><span class="ttl">电子版与纸质版一致性</span><span class="why"><i>易废</i>纸质改了电子版没改</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>逐页核对报价、签字、盖章、附件</p></details>
+</li>
+<li class="it" data-no="46">
+<label class="row"><input class="cb" type="checkbox" data-i="46" data-g="封装" aria-label="第 46 项 密封与封套标识"><span class="no">46</span><span class="tx"><span class="ttl">密封与封套标识</span><span class="why"><i>易废</i>未密封或标识缺失</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>封套密封、加盖公章、标注项目名称/编号/包号/投标人；开标一览表单独密封（如有）</p></details>
+</li>
+<li class="it" data-no="47">
+<label class="row"><input class="cb" type="checkbox" data-i="47" data-g="封装" aria-label="第 47 项 装订方式与纸张要求"><span class="no">47</span><span class="tx"><span class="ttl">装订方式与纸张要求</span><span class="why"><i>易废</i>活页未按要求或纸张不符</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>胶装/线装/活页按招标文件；纸张规格、单面/双面</p></details>
+</li>
+<li class="it" data-no="48">
+<label class="row"><input class="cb" type="checkbox" data-i="48" data-g="封装" aria-label="第 48 项 电子标书加密 / CA 签章"><span class="no">48</span><span class="tx"><span class="ttl">电子标书加密 / CA 签章</span><span class="why"><i>易废</i>CA 过期或漏签章</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>CA 锁有效、电子签章完整、加密/解密流程按要求</p></details>
+</li>
+</ul>
+<h2 class="grp" id="g-递交">递交<span class="gc" id="c-递交">0/9</span></h2>
+<ul class="items">
+<li class="it" data-no="49">
+<label class="row"><input class="cb" type="checkbox" data-i="49" data-g="递交" aria-label="第 49 项 投标截止时间与递交地点"><span class="no">49</span><span class="tx"><span class="ttl">投标截止时间与递交地点</span><span class="why"><i>易废</i>迟到或走错地点</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>以招标文件/更正公告为准；预留交通与安检时间</p></details>
+</li>
+<li class="it" data-no="50">
+<label class="row"><input class="cb" type="checkbox" data-i="50" data-g="递交" aria-label="第 50 项 授权代表到场证件"><span class="no">50</span><span class="tx"><span class="ttl">授权代表到场证件</span><span class="why"><i>易废</i>原件未带或证件过期</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>授权代表身份证原件、授权委托书原件、法定代表人身份证明原件</p></details>
+</li>
+<li class="it" data-no="51">
+<label class="row"><input class="cb" type="checkbox" data-i="51" data-g="递交" aria-label="第 51 项 投标保证金到账 / 保函原件"><span class="no">51</span><span class="tx"><span class="ttl">投标保证金到账 / 保函原件</span><span class="why"><i>易废</i>到账延迟或忘带保函</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>到账回单或保函原件；递交前核对账户信息</p></details>
+</li>
+<li class="it" data-no="52">
+<label class="row"><input class="cb" type="checkbox" data-i="52" data-g="递交" aria-label="第 52 项 投标文件递交签收"><span class="no">52</span><span class="tx"><span class="ttl">投标文件递交签收</span><span class="why"><i>易废</i>未签收或信息不全</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>当场核对签收人、时间、包号；保留回执或拍照</p></details>
+</li>
+<li class="it" data-no="53">
+<label class="row"><input class="cb" type="checkbox" data-i="53" data-g="递交" aria-label="第 53 项 澄清、答疑与更正公告"><span class="no">53</span><span class="tx"><span class="ttl">澄清、答疑与更正公告</span><span class="why"><i>易废</i>按旧版制作或错过延期</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>递交前每天查看；核对截止时间、参数、格式是否变更</p></details>
+</li>
+<li class="it" data-no="54">
+<label class="row"><input class="cb" type="checkbox" data-i="54" data-g="递交" aria-label="第 54 项 开标所需证件与设备"><span class="no">54</span><span class="tx"><span class="ttl">开标所需证件与设备</span><span class="why"><i>易废</i>忘带 CA 或设备没电</span></span><span class="tag imp">重要</span></label>
+<details class="kp"><summary>判定要点</summary><p>身份证、CA 锁、笔记本电脑、充电器、备用网络/热点</p></details>
+</li>
+<li class="it" data-no="55">
+<label class="row"><input class="cb" type="checkbox" data-i="55" data-g="递交" aria-label="第 55 项 电子平台上传 / 加密 / 解密"><span class="no">55</span><span class="tx"><span class="ttl">电子平台上传 / 加密 / 解密</span><span class="why"><i>易废</i>上传失败或密码错误</span></span><span class="tag must">必备</span></label>
+<details class="kp"><summary>判定要点</summary><p>提前上传，不卡截止点；核对上传成功回执；现场解密演练</p></details>
+</li>
+<li class="it" data-no="56">
+<label class="row"><input class="cb" type="checkbox" data-i="56" data-g="递交" aria-label="第 56 项 备份文件与应急方案"><span class="no">56</span><span class="tx"><span class="ttl">备份文件与应急方案</span><span class="why"><i>易废</i>备份版本与主文件不一致</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>备用 U 盘、纸质备份（如允许）、应急联系人、路线</p></details>
+</li>
+<li class="it" data-no="57">
+<label class="row"><input class="cb" type="checkbox" data-i="57" data-g="递交" aria-label="第 57 项 开标现场记录"><span class="no">57</span><span class="tx"><span class="ttl">开标现场记录</span><span class="why"><i>易废</i>未记录或异议未当场提</span></span><span class="tag norm">常规</span></label>
+<details class="kp"><summary>判定要点</summary><p>记录唱标报价、其他投标人信息、开标一览表拍照</p></details>
+</li>
+</ul>
+
+<section id="todo">
+  <h2 id="todo-n">未勾选清单（57 项）</h2>
+  <p class="hint">打印后照着这一条一条补，全部划掉再过一遍定稿。</p>
+  <ol id="todo-list"></ol>
+  <p class="empty" id="todo-empty" style="display:none">57 项已全部勾完。定稿前请再全文核对一遍报价、签章与电子版。</p>
+</section>
+
+<section class="cta">
+  <h2>这份清单免费 · 想再省一道工序</h2>
+  <p>本页 57 项全部免费，不收费、不注册；勾选状态只存在你自己的浏览器里。</p>
+  <div class="offer">
+    <a href="https://11ky-code.github.io/govbid-site/check.html" target="_blank" rel="noopener">
+      <b>代检 · ¥9.9/份 →</b>
+      <span>把投标文件 .docx 发来，我们跑 73 条机械格式规则，回 report.html + 最要紧的 3 条结论。</span>
+    </a>
+    <a href="https://11ky-code.github.io/govbid-site/pay.html" target="_blank" rel="noopener">
+      <b>自助完整版 · ¥19.9 买断 →</b>
+      <span>同一套 73 条规则，自己在本机无限次跑，解压即用。</span>
+    </a>
+  </div>
+  <p class="fine">不承诺不废标、不承诺中标；本清单是通用检查框架，具体份数、格式、时限以你手上的招标文件为准。</p>
+</section>
+
+<footer>
+条目取自《投标文件自查清单》57 项（资格 15 · 商务 12 · 技术 12 · 封装 9 · 递交 9）。<br>
+本页单文件、无外部资源、可离线打开；清除浏览器站点存储会清空勾选状态。
+</footer>
+</div>
+
+<script>
+(function(){
+  var KEY='wd-checklist-57-v1';
+  var GROUPS=['资格','商务','技术','封装','递交'];
+  var boxes=[].slice.call(document.querySelectorAll('input.cb'));
+  var total=boxes.length;
+  function load(){
+    try{
+      var raw=localStorage.getItem(KEY);
+      var a=raw?JSON.parse(raw):[];
+      return Array.isArray(a)?a:[];
+    }catch(e){return [];}
+  }
+  function persist(){
+    var ids=[];
+    boxes.forEach(function(b){ if(b.checked) ids.push(b.dataset.i); });
+    try{localStorage.setItem(KEY,JSON.stringify(ids));}catch(e){}
+  }
+  var saved=load();
+  boxes.forEach(function(b){
+    if(saved.indexOf(b.dataset.i)>=0) b.checked=true;
+    b.addEventListener('change',function(){ persist(); render(); });
+  });
+  function render(){
+    var done=0, per={};
+    GROUPS.forEach(function(g){ per[g]={done:0,total:0}; });
+    boxes.forEach(function(b){
+      var g=b.dataset.g;
+      var it=b.closest('.it');
+      if(it) it.classList.toggle('on',b.checked);
+      if(per[g]) per[g].total++;
+      if(b.checked){ done++; if(per[g]) per[g].done++; }
+    });
+    var rest=total-done;
+    var pct=total?Math.round(done/total*100):0;
+    document.getElementById('fill').style.width=pct+'%';
+    document.getElementById('done-n').textContent='已勾 '+done+' / '+total;
+    var restEl=document.getElementById('rest');
+    restEl.textContent=rest>0?('还差 '+rest+' 项'):'全部勾完';
+    restEl.classList.toggle('ok',rest===0);
+    GROUPS.forEach(function(g){
+      var c=document.getElementById('c-'+g);
+      if(c) c.textContent=per[g].done+'/'+per[g].total;
+      var ch=document.getElementById('ch-'+g);
+      if(ch){
+        ch.textContent=g+' '+per[g].done+'/'+per[g].total;
+        ch.classList.toggle('done',per[g].done===per[g].total);
+      }
+    });
+    var ol=document.getElementById('todo-list');
+    ol.innerHTML='';
+    boxes.forEach(function(b){
+      if(b.checked) return;
+      var it=b.closest('.it');
+      if(!it) return;
+      var no=it.querySelector('.no');
+      var ttl=it.querySelector('.ttl');
+      var li=document.createElement('li');
+      li.textContent=(no?no.textContent+' ':'')+(ttl?ttl.textContent:'');
+      ol.appendChild(li);
+    });
+    document.getElementById('todo-n').textContent='未勾选清单（'+rest+' 项）';
+    ol.style.display=rest>0?'block':'none';
+    document.getElementById('todo-empty').style.display=rest>0?'none':'block';
+  }
+  var btnPrint=document.getElementById('btn-print');
+  if(btnPrint) btnPrint.addEventListener('click',function(){ window.print(); });
+  var btnClear=document.getElementById('btn-clear');
+  if(btnClear) btnClear.addEventListener('click',function(){
+    if(!window.confirm('清空全部 57 项的勾选状态？')) return;
+    boxes.forEach(function(b){ b.checked=false; });
+    persist(); render();
+  });
+  document.addEventListener('visibilitychange',function(){
+    if(document.visibilityState==='visible'){
+      // 其他标签页改过勾选时同步一次
+      var now=load();
+      boxes.forEach(function(b){ b.checked=now.indexOf(b.dataset.i)>=0; });
+      render();
+    }
+  });
+  render();
+})();
+</script>
+</body>
+</html>
