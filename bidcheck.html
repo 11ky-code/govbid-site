@@ -73,7 +73,7 @@ footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--li
 <tr><td><b>价格</b></td><td>¥0</td><td class="price">¥19.9 一次性买断，无订阅、无按次费</td></tr>
 <tr><td><b>规则</b></td><td><b>5 类 / 6 个规则 ID</b>：M-01 缺目录、M-02 页脚无 PAGE 域、C-02 大小写金额不一致、S-01/S-02 签字/盖章占位为空、F-07 跨页表未设重复表头</td><td><b>73 条五组全开</b>：完整性 15 · 一致性 12 · 格式硬伤 19 · 签章类 12 · 可读性风险 15</td></tr>
 <tr><td><b>查什么</b></td><td>目录、页码、金额、签章、跨页表头这 5 类最高频硬伤</td><td>再加封面、投标函、授权委托书、报价表、资格声明、业绩表、偏离表、项目名称与编号一致、字体字号、标题编号断号、空段落/空白页/图片引用、修订痕迹与批注、目录页码、投标有效期/质保期/履约保证金关键词等</td></tr>
-<tr><td><b>输出</b></td><td>report.html + result.json + issues.xlsx（无 openpyxl 时 issues.csv）</td><td>同左，另附完整 73 条规则表、使用说明与批量 shell 循环命令</td></tr>
+<tr><td><b>输出</b></td><td>report.html + result.json + issues.xlsx（无 openpyxl 时 issues.csv）</td><td>同左，另附完整 73 条规则表、使用说明与批量 shell 循环命令；另附 286 条真实废标/终止变故与 16 个避坑场景（Excel 表 + 场景清单）</td></tr>
 <tr><td><b>运行</b></td><td colspan="2">本机、不联网、不上传、不调大模型；纯标准库零依赖；单份 ≤3 秒（实测毫秒级）；Word / WPS 保存的 .docx 均可</td></tr>
 <tr><td><b>批量</b></td><td>单份运行（同目录用 README 的 shell 循环）</td><td>同左，附批量命令与说明，多包多标段逐份查</td></tr>
 <tr><td><b>适合</b></td><td>先验证「本地、准确、不吓人」</td><td>投标专员、标书制作/代做团队、多包多标段逐份查完</td></tr>
@@ -102,14 +102,17 @@ footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--li
 <td>从<b>招标文件</b>里抽出否决/废标条款、资格要求、★▲实质性条款、保证金、时间节点，生成可勾选清单</td>
 <td>刚拿到招标文件，先搞清哪些是一踩就死的</td></tr>
 </tbody></table>
-<p class="kicker">三个都免费、都在本机跑、都不联网。<b>完整版 ¥19.9</b> 把 73 条规则全开（免费版只开其中 5 类），并出可打印的完整问题清单。</p>
+<p class="kicker">三个都免费、都在本机跑、都不联网。<b>完整版 ¥19.9</b> 把 73 条规则全开（免费版只开其中 5 类），并出可打印的完整问题清单；另附 286 条真实废标/终止变故与 16 个避坑场景（Excel 表 + 场景清单，来自政府公开公告标题，截至 2026-12-14，只作自查参考）。</p>
+
+<h2>先看报告长什么样</h2>
+<p>不想听描述？<a href="sample-report.html"><b>→ 打开一份真实运行输出（公开样例报告）</b></a>——把引擎跑出来的 report.html 正文原样贴上去的，不是截图、不是示意图。</p>
 
 <h2>怎么买</h2>
 <div class="cta big" id="buy-full">
 <p><a href="pay.html"><b>→ 去付款页，选 ¥19.9 完整版（商品编号 bidcheck19）</b></a></p>
 <p class="kicker">付款页按步骤：扫码付款 → 备注商品编号 → 开 issue 贴付款截图 → 机器回你专属交付页（完整版 zip + 使用说明）。</p>
 </div>
-<p>完整版交付：<code>bid-format-check-pro-1.0.0.zip</code>（引擎 check.py + RULES.md 73 条 + README 三步用法 + 示例 .docx + run.sh），解压即用，不依赖任何外部路径；本机运行、不联网、不上传。免费版在 <a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">SkillHub 商店页</a> 直接装。</p>
+<p>完整版交付：<code>bid-format-check-pro-1.0.1.zip</code>（引擎 check.py + RULES.md 73 条 + README 三步用法 + 示例 .docx + run.sh + <code>废标终止避坑表.xlsx</code> + <code>避坑-16-场景.md</code> + LICENSE.md），解压即用，不依赖任何外部路径；本机运行、不联网、不上传。避坑表来自政府公开公告标题（截至 2026-12-14），含 286 条有效项目变故与 16 个场景，只作自查参考。免费版在 <a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">SkillHub 商店页</a> 直接装。</p>
 <p class="kicker">边界：¥19.9 买的是「把机械格式项查干净」的工具，不是中标承诺；不替代内容审标、资格评审与评委判断。退款口径见 FAQ。</p>
 
 <h2>常见问题</h2>
