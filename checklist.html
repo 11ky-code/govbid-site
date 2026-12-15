@@ -69,6 +69,10 @@ details.kp p{margin:2px 0 8px;line-height:1.6}
 .offer a b{display:block;font-size:16px}
 .offer a span{display:block;font-size:13px;color:#41564a;margin-top:2px;line-height:1.5}
 .cta .fine{font-size:12.5px;color:#b8c9bd;margin:12px 0 0}
+.lead-cta{margin:10px 0 4px;padding:10px 12px;border:1px solid #b9d3c1;border-left:4px solid var(--accent2);border-radius:10px;background:var(--soft);font-size:14px;line-height:1.55}
+.lead-cta a{color:var(--accent);font-weight:700}
+.nudge{margin:10px 0 0;padding:9px 11px;border-radius:9px;background:#fff5df;border:1px solid #ecd9a9;font-size:13.5px;line-height:1.55;color:#5a4208}
+.nudge a{color:var(--accent);font-weight:700}
 footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
 @media (max-width:480px){
   .wrap{padding:12px 10px 60px}
@@ -105,6 +109,24 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
   a{color:#000;text-decoration:none}
 }
 </style>
+
+<!-- meta:start -->
+<meta property="og:site_name" content="招标盯梢日报">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="标书格式自查清单 · 57 项 · 免费可打印">
+<meta property="og:description" content="投标文件格式自查清单：资格 / 商务 / 技术 / 封装 / 递交 57 项逐项勾选，进度与未勾选清单自动汇总，勾选状态存本机浏览器，可打印。免费。">
+<meta property="og:url" content="https://11ky-code.github.io/govbid-site/checklist.html">
+<meta property="og:image" content="https://11ky-code.github.io/govbid-site/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="招标盯梢日报 · 每天替你盯 25 个政府采购平台">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="标书格式自查清单 · 57 项 · 免费可打印">
+<meta name="twitter:description" content="投标文件格式自查清单：资格 / 商务 / 技术 / 封装 / 递交 57 项逐项勾选，进度与未勾选清单自动汇总，勾选状态存本机浏览器，可打印。免费。">
+<meta name="twitter:image" content="https://11ky-code.github.io/govbid-site/assets/og-cover.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://11ky-code.github.io/govbid-site/checklist.html#software","name":"标书格式自查清单（57 项）","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"投标文件格式自查清单：资格 / 商务 / 技术 / 封装 / 递交 57 项逐项勾选，进度与未勾选清单自动汇总，勾选状态存本机浏览器，可打印。免费。","url":"https://11ky-code.github.io/govbid-site/checklist.html","inLanguage":"zh-CN","publisher":{"@id":"https://11ky-code.github.io/govbid-site/#organization"},"isAccessibleForFree":true}</script>
+<!-- meta:end -->
 </head>
 <body>
 <div class="wrap">
@@ -112,6 +134,8 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
 <h1>标书格式自查清单</h1>
 <p class="kicker">57 项 · 资格 / 商务 / 技术 / 封装 / 递交 · 免费 · 可打印 · 勾选状态只存在本机浏览器</p>
 </header>
+
+<p class="lead-cta">这份清单免费，勾完还差几项？→ 也可以让我代检（<a href="https://11ky-code.github.io/govbid-site/check.html" target="_blank" rel="noopener">¥9.9/份</a>）：把 .docx 发来，73 条机械格式规则跑一遍，通常当天回 report.html。</p>
 
 <div class="hud">
   <div class="hudtop">
@@ -381,6 +405,7 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
   <p class="hint">打印后照着这一条一条补，全部划掉再过一遍定稿。</p>
   <ol id="todo-list"></ol>
   <p class="empty" id="todo-empty" style="display:none">57 项已全部勾完。定稿前请再全文核对一遍报价、签章与电子版。</p>
+  <p class="nudge" id="nudge" style="display:none"><b id="nudge-n"></b>未勾选 —— 不想自己逐项核？<a href="https://11ky-code.github.io/govbid-site/check.html" target="_blank" rel="noopener">让我代检（¥9.9/份）</a>：把 .docx 发来，73 条规则跑一遍，通常当天回 report.html。</p>
 </section>
 
 <section class="cta">
@@ -389,13 +414,14 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
   <div class="offer">
     <a href="https://11ky-code.github.io/govbid-site/check.html" target="_blank" rel="noopener">
       <b>代检 · ¥9.9/份 →</b>
-      <span>把投标文件 .docx 发来，我们跑 73 条机械格式规则，回 report.html + 最要紧的 3 条结论。</span>
+      <span>把投标文件 .docx 发来，我们跑 73 条机械格式规则，回 report.html + 最要紧的 3 条结论；3 个工作日内（通常当天）。</span>
     </a>
     <a href="https://11ky-code.github.io/govbid-site/pay.html" target="_blank" rel="noopener">
       <b>自助完整版 · ¥19.9 买断 →</b>
       <span>同一套 73 条规则，自己在本机无限次跑，解压即用。</span>
     </a>
   </div>
+  <p class="fine">免费版在 SkillHub 直接装：5 类规则 / 6 个规则 ID（¥0）；代检与完整版是同一套 73 条规则的全开版。</p>
   <p class="fine">不承诺不废标、不承诺中标；本清单是通用检查框架，具体份数、格式、时限以你手上的招标文件为准。</p>
 </section>
 
@@ -411,6 +437,7 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
   var GROUPS=['资格','商务','技术','封装','递交'];
   var boxes=[].slice.call(document.querySelectorAll('input.cb'));
   var total=boxes.length;
+  var nudgeShown={}; // 每个「还差 10/20/30/40/50 项」档位只提示一次
   function load(){
     try{
       var raw=localStorage.getItem(KEY);
@@ -469,6 +496,16 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
     document.getElementById('todo-n').textContent='未勾选清单（'+rest+' 项）';
     ol.style.display=rest>0?'block':'none';
     document.getElementById('todo-empty').style.display=rest>0?'none':'block';
+    var nudge=document.getElementById('nudge');
+    if(nudge){
+      if(rest>0 && rest%10===0 && !nudgeShown[rest]){
+        nudgeShown[rest]=true;
+        document.getElementById('nudge-n').textContent='还差 '+rest+' 项';
+        nudge.style.display='block';
+      }else{
+        nudge.style.display='none'; // 只在正好「还差整十项」时露一次，其余时候收起，避免显示过期数字
+      }
+    }
   }
   var btnPrint=document.getElementById('btn-print');
   if(btnPrint) btnPrint.addEventListener('click',function(){ window.print(); });
@@ -476,6 +513,9 @@ footer{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.6}
   if(btnClear) btnClear.addEventListener('click',function(){
     if(!window.confirm('清空全部 57 项的勾选状态？')) return;
     boxes.forEach(function(b){ b.checked=false; });
+    nudgeShown={};
+    var nudge=document.getElementById('nudge');
+    if(nudge) nudge.style.display='none';
     persist(); render();
   });
   document.addEventListener('visibilitychange',function(){
