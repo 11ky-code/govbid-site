@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投标文件格式合规自检（机械规则版）· 发出前机械体检</title>
+<meta name="description" content="投标文件格式合规自检：发出前机械体检，查大模型查不准的格式硬伤——目录、页码域、大小写金额、签章占位、跨页表头。免费版 5 类规则，完整版 73 条；本机运行、不联网、不上传，¥19.9 买断。">
+<link rel="alternate" type="application/rss+xml" title="招标盯梢日报" href="https://11ky-code.github.io/govbid-site/feed.xml">
+<link rel="stylesheet" href="https://11ky-code.github.io/govbid-site/assets/site.css">
+<style>:root{--ink:#111;--mut:#6b6b6b;--line:#e6e6e6;--bg:#fff;--acc:#0b5cc4;--soft:#fafafa}
+*{box-sizing:border-box}
+body{font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+max-width:820px;margin:0 auto;padding:22px 18px 60px;color:var(--ink);background:var(--bg)}
+header{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+h1{font-size:21px;margin:0}h2{font-size:16px;margin:26px 0 8px}h3{font-size:14px;margin:18px 0 6px}
+.kicker{color:var(--mut);font-size:12px;margin-top:4px}
+.fresh{background:var(--soft);border:1px solid var(--line);border-radius:6px;
+padding:10px 12px;font-size:12.5px;color:#333;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--soft)}
+.card .n{font-size:20px;font-weight:600;line-height:1.2}
+.card .l{font-size:12px;color:var(--mut)}
+.item{border-bottom:1px solid var(--line);padding:9px 0}
+.item .t{font-size:14px}.item .d{color:var(--mut);font-size:12px;margin-top:2px}
+.tag{display:inline-block;background:#f0f0f0;border-radius:3px;padding:0 6px;
+font-size:11px;color:#333;margin-right:6px}
+.tag.hot{background:#ffe9a8}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+nav{font-size:13px;margin:10px 0}nav a{margin-right:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600}
+.price{font-weight:600}
+footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--line);padding-top:12px}
+.cta{background:var(--soft);border:1px solid var(--line);padding:12px 14px;margin:16px 0;font-size:13.5px}
+.big{font-size:15px}
+@media(prefers-color-scheme:dark){:root{--ink:#eaeaea;--mut:#9a9a9a;--line:#2e2e2e;--bg:#141414;--soft:#1b1b1b}
+.tag{background:#262626;color:#ddd}.tag.hot{background:#4a3d12;color:#f0d99a}}</style><link rel="canonical" href="https://11ky-code.github.io/govbid-site/bidcheck.html"></head><body>
+<header><h1>投标文件格式合规自检（机械规则版）</h1>
+<div class="kicker">发出前机械体检，查大模型查不准的那些硬伤。不是审内容、不预测中标——只回答「文件结构有没有硬伤」。</div></header>
+<nav><a href="index.html">这是什么</a><a href="shop.html">单品清单</a><a href="pay.html">怎么买</a><a href="bidcheck.html">投标体检</a><a href="sample.html">今天的样例</a><a href="portfolio.html">接单交付</a><a href="feed.xml">RSS</a></nav>
+<div class="cta big" id="buy">
+<p><a href="pay.html"><b>→ 完整版 ¥19.9 买断 · 去付款页</b></a>　<span class="kicker">（付款页选 ¥19.9 档，商品编号 <code>bidcheck19</code>）</span></p>
+<p><a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow"><b>→ 免费版 5 类规则 · SkillHub 商店页</b></a>　<span class="kicker">（¥0，装完就能跑）</span></p>
+</div>
+<div class="grid">
+<div class="card"><div class="n">73 条</div><div class="l">完整版确定性规则 · 五组</div></div>
+<div class="card"><div class="n">≤3 秒</div><div class="l">单份 .docx 检查（本机实测毫秒级）</div></div>
+<div class="card"><div class="n">本机</div><div class="l">不联网 · 不上传 · 不调大模型</div></div>
+<div class="card"><div class="n">¥19.9</div><div class="l">完整版一次性买断</div></div>
+</div>
+<h2>这是什么</h2>
+<p>把一份 <b>.docx</b> 投标文件交给它，用 73 条确定性规则核对排版与结构硬伤：目录、页码域、大小写金额、签章占位、跨页表头、字体字号、标题编号、图片引用等。读的是文件里的域、表格属性与段落结构——有就有、没有就没有，同样的输入每次给同样的结果。</p>
+<p>它<b>不</b>评价技术方案与商务内容写得好不好，<b>不</b>解析招标文件全文做资格或评分响应性评审，<b>不</b>预测中标；所有命中项都带规则 id 与 ≤80 字证据片段，供人工复核后处理。</p>
+<div class="fresh"><b>和内容审标类工具的分工：</b>它们回答「写得行不行、响应不响应」，这里回答「文件结构有没有硬伤」。两个都要时，先用本工具把格式清干净，再用内容工具审内容。</div>
+
+<h2>真实抓到的错误示例：8 条</h2>
+<p class="kicker">真实输出 · 样本 bid.docx · 运行于 2026-12-15 01:33 CST · 规则 73 条 · FAIL 4 / WARN 12 / INFO 4</p>
+<p>下面每一条都直接取自本次运行的 <code>result.json</code>（bid.docx，共 20 条命中/提示，节选 8 条）：规则编号、等级、标题、证据片段原样保留，未改写、未补造。「为什么会被形式性废标」一列是说明，供你对照自己标书逐条复核。</p>
+<table>
+<tr><th>规则编号</th><th>等级</th><th>证据片段（原样，≤80 字）</th><th>为什么会被形式性废标</th></tr>
+<tr><td><b>M-01</b> · 目录</td><td><span class="tag hot">FAIL</span></td><td>全文未检出 TOC 域，也未出现“目录”标题</td><td>招标文件对目录或编排有要求的，缺目录就是明面上的格式缺项；评标进入符合性检查时，可能被按「未按格式编制」处理。补齐目录并刷新域。</td></tr>
+<tr><td><b>M-02</b> · 页脚 PAGE 域页码</td><td><span class="tag hot">FAIL</span></td><td>全部页脚均无 PAGE 域，页码缺失或为静态文字</td><td>页码缺失或为手打静态数字，页数一变就对不上；招标文件要求自动页码、连续编排的，可能被认定格式不响应。在页脚插入 PAGE 域。</td></tr>
+<tr><td><b>M-04</b> · 封面要素</td><td><span class="tag hot">FAIL</span></td><td>封面区未同时检出“投标文件”与项目/投标人要素：投标文件投标函授权委托书投标保证金凭证报价一览表技术方案资格审查资料工期：160日历天投标报价：人民</td><td>封面缺「投标文件」标识或项目、投标人要素，评委翻开第一页核对封面时就会被退回；封面信息要与招标文件一致、齐全。</td></tr>
+<tr><td><b>M-06</b> · 法定代表人身份证明</td><td><span class="tag hot">FAIL</span></td><td>未检出“法定代表人身份证明”</td><td>缺少法定代表人身份证明，资格审查或符合性检查会按资料不齐处理，属高风险缺项；附上身份证明并签章。</td></tr>
+<tr><td><b>C-10</b> · 投标有效期满足下限</td><td><span class="tag">WARN</span></td><td>未检出“投标有效期 N 日历日”的明确表述</td><td>投标有效期是常见实质性条款；没写明「N 日历日」或天数低于招标要求，可能被认定未实质性响应。</td></tr>
+<tr><td><b>F-14</b> · 页边距异常</td><td><span class="tag">WARN</span></td><td>w:sectPr 未设置 pgMar 页边距</td><td>页边距不在常规范围，打印、装订可能裁字或越界；评审核对版式时会被要求澄清或扣分，盖章装订前先改回常规值。</td></tr>
+<tr><td><b>S-03</b> · 签章图像缺失</td><td><span class="tag">WARN</span></td><td>存在签章/签字文字占位，但全文无任何签章图片（可能未实签）</td><td>全文只有「签字／盖章」文字占位、没有任何签章图片，评审看到的就是未签未盖——这是最常见的形式性废标项之一。插入签章图或电子签章后复核。</td></tr>
+<tr><td><b>R-07</b> · 关键词：投标有效期</td><td><span class="tag">WARN</span></td><td>全文未出现“投标有效期”</td><td>全文检索不到「投标有效期」；招标文件把有效期列为实质性要求时，评委找不到对应表述就可能判未响应。在投标函里明确写出天数。</td></tr>
+</table>
+<div class="fresh">读法：证据片段只截 ≤80 字，不整段复制原文；等级是引擎默认等级，命中后仍需人工复核。同一引擎在完整样例（天津科技设施运维-投标文件.docx）上的输出是 FAIL 0 / WARN 0 / INFO 4——正常文件不乱报。</div>
+
+<h2>免费版 vs 完整版</h2>
+<table>
+<tr><th>对比项</th><th>免费版（SkillHub）</th><th>完整版（¥19.9 买断）</th></tr>
+<tr><td><b>价格</b></td><td>¥0</td><td class="price">¥19.9 一次性买断，无订阅、无按次费</td></tr>
+<tr><td><b>规则</b></td><td><b>5 类 / 6 个规则 ID</b>：M-01 缺目录、M-02 页脚无 PAGE 域、C-02 大小写金额不一致、S-01/S-02 签字/盖章占位为空、F-07 跨页表未设重复表头</td><td><b>73 条五组全开</b>：完整性 15 · 一致性 12 · 格式硬伤 19 · 签章类 12 · 可读性风险 15</td></tr>
+<tr><td><b>查什么</b></td><td>目录、页码、金额、签章、跨页表头这 5 类最高频硬伤</td><td>再加封面、投标函、授权委托书、报价表、资格声明、业绩表、偏离表、项目名称与编号一致、字体字号、标题编号断号、空段落/空白页/图片引用、修订痕迹与批注、目录页码、投标有效期/质保期/履约保证金关键词等</td></tr>
+<tr><td><b>输出</b></td><td>report.html + result.json + issues.xlsx（无 openpyxl 时 issues.csv）</td><td>同左，另附完整 73 条规则表、使用说明与批量 shell 循环命令</td></tr>
+<tr><td><b>运行</b></td><td colspan="2">本机、不联网、不上传、不调大模型；纯标准库零依赖；单份 ≤3 秒（实测毫秒级）；Word / WPS 保存的 .docx 均可</td></tr>
+<tr><td><b>批量</b></td><td>单份运行（同目录用 README 的 shell 循环）</td><td>同左，附批量命令与说明，多包多标段逐份查</td></tr>
+<tr><td><b>适合</b></td><td>先验证「本地、准确、不吓人」</td><td>投标专员、标书制作/代做团队、多包多标段逐份查完</td></tr>
+<tr><td><b>入口</b></td><td><a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">SkillHub 免费版</a>（slug bid-format-check）</td><td><a href="pay.html">付款页 ¥19.9</a>（商品编号 bidcheck19）</td></tr>
+</table>
+<p class="kicker">买断后同一大版本内规则更新免费拿；不设订阅、不按次计费、不做「先免费后弹窗锁结果」。两档共用同一套本地引擎与同一份规则表，差别只在规则覆盖面与输出形态。</p>
+
+<h2>怎么用：三步</h2>
+<ol>
+<li><b>装技能</b>：打开 <a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">SkillHub 商店页</a> 点安装，或命令行：<br><code>skillhub install bid-format-check --namespace user_31151bb5</code></li>
+<li><b>传 .docx</b>：在技能目录里运行检查（Word / WPS 另存为 .docx 即可）：<br><code>python3 scripts/check.py 你的标书.docx --out-dir out</code><br>可选传项目名称、编号、截止时间、有效期做一致性比对：<code>--project-name "项目名称" --project-no "项目编号" --deadline 2026-12-20 --validity-days 90</code></li>
+<li><b>看报告</b>：打开 <code>out/report.html</code>（自包含、可打印，浏览器打印 → 另存为 PDF）；问题清单看 <code>out/issues.xlsx</code>（无 openpyxl 时自动降级为 <code>issues.csv</code>）；给脚本二次处理看 <code>out/result.json</code>。每条命中都有规则 id、等级（FAIL / WARN / INFO）与 ≤80 字证据片段。</li>
+</ol>
+<p class="kicker">批量（单份运行 + README 的 shell 循环）：<code>for f in *.docx; do python3 scripts/check.py &quot;$f&quot; --out-dir out; done</code></p>
+<div class="fresh">旧版 .doc、扫描件、PDF 不解析：请先在 Word / WPS 里另存为 .docx。你可以在隔离机器或内网机上运行，用防火墙或抓包验证没有任何出站请求。</div>
+
+<h2>怎么买</h2>
+<div class="cta big" id="buy-full">
+<p><a href="pay.html"><b>→ 去付款页，选 ¥19.9 完整版（商品编号 bidcheck19）</b></a></p>
+<p class="kicker">付款页按步骤：扫码付款 → 备注商品编号 → 开 issue 贴付款截图 → 机器回你专属交付页（完整版 zip + 使用说明）。</p>
+</div>
+<p>完整版交付：<code>bid-format-check-pro-1.0.0.zip</code>（引擎 check.py + RULES.md 73 条 + README 三步用法 + 示例 .docx + run.sh），解压即用，不依赖任何外部路径；本机运行、不联网、不上传。免费版在 <a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">SkillHub 商店页</a> 直接装。</p>
+<p class="kicker">边界：¥19.9 买的是「把机械格式项查干净」的工具，不是中标承诺；不替代内容审标、资格评审与评委判断。退款口径见 FAQ。</p>
+
+<h2>常见问题</h2>
+<div class="item"><div class="t"><b>Q1. 支持 .doc 吗？</b></div><div class="d">不支持旧版 .doc；只解析 .docx（Word 2007 及以后，或 WPS 另存为 .docx）。遇到 .doc 会明确跳过并提示，不会假装检查过。</div></div>
+<div class="item"><div class="t"><b>Q2. 会不会误报？</b></div><div class="d">每条命中都带规则 id 与 ≤80 字原文证据，能定位到具体段落、表格或域才报；字体字号混用、超长单行这类启发式规则默认 WARN，按规则 id 人工复核可忽略。宁可少报，不把「看起来像」写成 FAIL。</div></div>
+<div class="item"><div class="t"><b>Q3. 能查招标文件吗？</b></div><div class="d">能做一致性对照：用 --project-name / --project-no / --deadline / --validity-days 传入项目名称、项目编号、截止时间、投标有效期，核对标书里这些值前后一致、与传入值一致。不解析招标文件全文，不做资格条件、评分办法、技术参数的响应性评审。</div></div>
+<div class="item"><div class="t"><b>Q4. 能批量吗？</b></div><div class="d">能，引擎按单份运行；同目录多份用 README 的一行 shell 循环逐份跑，每份输出独立的 report.html / result.json / issues.xlsx（或 issues.csv），不混在一起。</div></div>
+<div class="item"><div class="t"><b>Q5. 报告能打印吗？</b></div><div class="d">能。report.html 自包含，无外部 JS / CSS / CDN，浏览器直接「打印 → 另存为 PDF」；问题清单提供 issues.xlsx（有 openpyxl 时）或 issues.csv；报告只放 ≤80 字证据片段，不复制标书全文。</div></div>
+<div class="item"><div class="t"><b>Q6. 会上传我的文件吗？</b></div><div class="d">不会。本机运行、不联网、不上传，不调用任何外部 API 或大模型，断网也能用；可以在隔离机器或内网机上跑。</div></div>
+<div class="item"><div class="t"><b>Q7. 能退款吗？</b></div><div class="d">交付失败、文件无法运行或与描述明显不符，当天全额退；30 天内，如果完整版在你的真实标书上没有比人工检查多找出任何一条可复核的问题，凭报告可申请全额退；规则源码交付后不支持「用完了再退」的无理由退款。</div></div>
+<div class="item"><div class="t"><b>Q8. 能保证不废标吗？</b></div><div class="d">不能，也不做这种承诺。它只把格式类、可机械核验的项逐条查出来，给你一份可复核的清单；标书内容质量、资格条件、报价策略和评标委员会的判断都不在能力内。报告是「提交前自检清单」，不是「中标保证书」。</div></div>
+<div class="item"><div class="t"><b>Q9. 支持 WPS、扫描件、PDF 吗？</b></div><div class="d">支持 Word / WPS 保存的 .docx；不支持扫描件（本质是图片，没有可解析的文字结构），也不支持直接查 PDF（没有 docx 的段落、域和表格属性）。请先另存为 .docx。</div></div>
+<div class="item"><div class="t"><b>Q10. 用什么环境跑？需要装什么？</b></div><div class="d">Python 3.10 及以上（已在 3.14 实测），纯标准库、零第三方依赖，不需要 pip install；Windows / macOS / Linux 均可。不联网、不注册账号、不需要 API Key；单份 ≤3 秒（以本机实测为准）。</div></div>
+
+<h2>本机运行</h2>
+<div class="fresh"><b>本工具本机运行、不联网、不上传你的文件。</b>不调用大模型或外部 API；报告只含规则命中与 ≤80 字证据片段，不复制标书全文；输出只写到 <code>--out-dir</code>。</div>
+<p class="kicker">免费版商店页：<a href="https://skillhub.cn/skills/bid-format-check" target="_blank" rel="nofollow">https://skillhub.cn/skills/bid-format-check</a> · 安装命令：<code>skillhub install bid-format-check --namespace user_31151bb5</code></p>
+
+<footer>本站为第三方信息服务，与各级政府采购平台及监管机构无关。只汇总依法公开的公告标题、
+采购单位、日期与来源链接；不含附件与个人信息。<br>
+页面生成于 2026-12-15 · 最后更新 2026-12-15 12:37 CST</footer>
+</body></html>
