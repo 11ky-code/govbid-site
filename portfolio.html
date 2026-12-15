@@ -31,6 +31,11 @@ th{font-size:12px;color:var(--mut);font-weight:600}
 footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--line);padding-top:12px}
 .cta{background:var(--soft);border:1px solid var(--line);padding:12px 14px;margin:16px 0;font-size:13.5px}
 .big{font-size:15px}
+/* 手机端表格：窄屏下允许横向滚动，避免中文单元格被挤成竖排单字（2026-12-15 截图发现） */
+@media(max-width:560px){
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+  th,td{white-space:nowrap}
+}
 @media(prefers-color-scheme:dark){:root{--ink:#eaeaea;--mut:#9a9a9a;--line:#2e2e2e;--bg:#141414;--soft:#1b1b1b}
 .tag{background:#262626;color:#ddd}.tag.hot{background:#4a3d12;color:#f0d99a}}</style><!-- cm:start -->
 <link rel="canonical" href="https://11ky-code.github.io/govbid-site/portfolio.html">
@@ -46,10 +51,10 @@ footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--li
 <div class="kicker">数据采集 / 清洗 / 监控 / 自动化报表 —— 手上这套东西就是证据</div></header>
 <nav><a href="index.html">这是什么</a><a href="shop.html">单品清单</a><a href="pay.html">怎么买</a><a href="bidcheck.html">投标体检</a><a href="check.html">代检</a><a href="checklist.html">自查清单</a><a href="sample.html">今天的样例</a><a href="portfolio.html">接单交付</a><a href="feed.xml">RSS</a></nav>
 <div class="fresh"><b>数据截至 2026-12-15</b> ·
-最后更新 2026-12-15 16:08 CST · 本页所有数字来自当天扫描，不是编的</div>
+最后更新 2026-12-15 16:38 CST · 本页所有数字来自当天扫描，不是编的</div>
 <h2>实测规模</h2>
-<div class="grid"><div class="card"><div class="n">4970</div><div class="l">库内累计公告（去重后）</div></div><div class="card"><div class="n">14/14</div><div class="l">在扫的官方站点</div></div><div class="card"><div class="n">1382</div><div class="l">单日新增（按发布日期）</div></div><div class="card"><div class="n">103</div><div class="l">单日关键词命中</div></div><div class="card"><div class="n">1.73 亿</div><div class="l">当日最大意向单</div></div><div class="card"><div class="n">40</div><div class="l">单日废标/终止</div></div></div>
-<p>分省分布：中央 1010 · 中石化 868 · 湖北 537 · 天津 411 · 上海 296 · 新疆 282 · 广西 212 · 山东 178 · 大连 149 · 青海 140 · 湖南 127 · 山西 116 · 吉林 114 · 安徽 106 · 贵州 90 · 南网结果 63 · 上海意向 54 · 江苏 51 · 中国邮政 44 · 山东意向 29 · 北京意向 29 · 邮政结果 24 · 宁波 19 · 南网招标 19 · 陕西 2。</p>
+<div class="grid"><div class="card"><div class="n">5259</div><div class="l">库内累计公告（去重后）</div></div><div class="card"><div class="n">14/14</div><div class="l">在扫的官方站点</div></div><div class="card"><div class="n">1638</div><div class="l">单日新增（按发布日期）</div></div><div class="card"><div class="n">119</div><div class="l">单日关键词命中</div></div><div class="card"><div class="n">1.73 亿</div><div class="l">当日最大意向单</div></div><div class="card"><div class="n">40</div><div class="l">单日废标/终止</div></div></div>
+<p>分省分布：中央 1086 · 中石化 904 · 湖北 565 · 天津 434 · 上海 329 · 新疆 286 · 广西 224 · 山东 188 · 大连 153 · 青海 149 · 湖南 139 · 吉林 124 · 山西 117 · 安徽 112 · 贵州 96 · 南网结果 63 · 上海意向 59 · 中国邮政 53 · 江苏 51 · 山东意向 31 · 北京意向 29 · 邮政结果 24 · 宁波 22 · 南网招标 19 · 陕西 2。</p>
 <h2>能接的活</h2>
 <table><thead><tr><th>类型</th><th>交付物</th><th>周期</th><th>报价</th></tr></thead><tbody>
 <tr><td><b>公开数据抓取 / 结构化</b></td><td>CSV + 每日增量 + 抓取脚本 + 反爬说明</td><td>3–7 天</td><td>1,500–4,000</td></tr>
@@ -76,5 +81,5 @@ footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--li
 
 <footer>本站为第三方信息服务，与各级政府采购平台及监管机构无关。只汇总依法公开的公告标题、
 采购单位、日期与来源链接；不含附件与个人信息。<br>
-数据截至 2026-12-15 · 最后更新 2026-12-15 16:08 CST</footer>
+数据截至 2026-12-15 · 最后更新 2026-12-15 16:38 CST</footer>
 </body></html>

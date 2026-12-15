@@ -31,6 +31,11 @@ th{font-size:12px;color:var(--mut);font-weight:600}
 footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--line);padding-top:12px}
 .cta{background:var(--soft);border:1px solid var(--line);padding:12px 14px;margin:16px 0;font-size:13.5px}
 .big{font-size:15px}
+/* 手机端表格：窄屏下允许横向滚动，避免中文单元格被挤成竖排单字（2026-12-15 截图发现） */
+@media(max-width:560px){
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+  th,td{white-space:nowrap}
+}
 @media(prefers-color-scheme:dark){:root{--ink:#eaeaea;--mut:#9a9a9a;--line:#2e2e2e;--bg:#141414;--soft:#1b1b1b}
 .tag{background:#262626;color:#ddd}.tag.hot{background:#4a3d12;color:#f0d99a}}</style><!-- cm:start -->
 <link rel="canonical" href="https://11ky-code.github.io/govbid-site/sku-K04.html">
@@ -69,5 +74,5 @@ footer{margin-top:34px;color:#999;font-size:11.5px;border-top:1px solid var(--li
 <footer>公告聚合与推送服务 · 公告来自政府依法公开的公告页 · 不含联系人姓名与电话</footer>
 <footer>本站为第三方信息服务，与各级政府采购平台及监管机构无关。只汇总依法公开的公告标题、
 采购单位、日期与来源链接；不含附件与个人信息。<br>
-统计截至 2026-12-15 · 最后更新 2026-12-15 16:08 CST</footer>
+统计截至 2026-12-15 · 最后更新 2026-12-15 16:38 CST</footer>
 </body></html>
